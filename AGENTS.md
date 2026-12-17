@@ -1,5 +1,7 @@
 # NestTuner — regras para agentes
 
+Para retomar o projeto, consulte [docs/HANDOFF.md](docs/HANDOFF.md). As regras existentes continuam canônicas.
+
 ## Produto
 NestTuner é um afinador profissional do ecossistema MillionsNest. A experiência pública não exige cadastro e processa áudio localmente.
 
